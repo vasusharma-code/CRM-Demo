@@ -87,7 +87,7 @@ const SalesDashboard = () => {
     } finally {
       if (!silent) setLoading(false);
     }
-  };
+  };  // fetchLeads is a function which will fetch all the leads using axios this function 
 
   const fetchDailyCount = async () => {
     try {
@@ -328,9 +328,9 @@ const SalesDashboard = () => {
                   <th className="px-6 py-3">Number</th>
                   <th className="px-6 py-3">Source</th>
                   <th className="px-6 py-3">Call Status</th>
-                  <th className="px-6 py-3">12th Details</th>
+                  <th className="px-6 py-3">NEET PG Details</th>
                   <th className="px-6 py-3">Batch</th>
-                  <th className="px-6 py-3">Books & Discount</th>
+                  <th className="px-6 py-3">Discount</th>
                   <th className="px-6 py-3">Follow Up</th>
                   <th className="px-6 py-3">Comments</th>
                   <th className="px-6 py-3">Lead Type</th>
@@ -348,10 +348,11 @@ const SalesDashboard = () => {
                     </td>
                     <td className="px-6 py-4">
                       <div className="flex gap-2 items-center">
+                        {/* Marks display */}
                         <div className="border rounded px-2 py-1 bg-gray-100 min-w-[60px] text-sm font-semibold">
-                          {lead.twelfthPCMMarks || 'PCM'}
+                          {lead.twelfthPCMMarks || 'Marks'}
                         </div>
-                        <select
+                        {/* <select
                           className="select select-bordered select-sm"
                           value={lead.twelfthPCMMarks || ''}
                           onChange={e => handleLeadFieldChange(lead.id, 'twelfthPCMMarks', e.target.value)}
@@ -364,11 +365,18 @@ const SalesDashboard = () => {
                           <option value="70-80">70-80%</option>
                           <option value="80-90">80-90%</option>
                           <option value=">90">&gt;90%</option>
-                        </select>
+                        </select> */}
+                        <input 
+                        type="text" 
+                        placeholder='Enter marks' 
+                        className='input input-bordered input-sm w-20' 
+                        value={lead.twelfthPCMMarks || ''} 
+                        onChange={e => handleLeadFieldChange(lead.id, 'twelfthPCMMarks', e.target.value)}
+                        onBlur={() => saveLeadDetails(lead)}  />
                         <div className="border rounded px-2 py-1 bg-gray-100 min-w-[60px] text-sm font-semibold">
-                          {lead.twelfthEnglishMarks || 'English'}
+                          {lead.twelfthEnglishMarks || 'Rank'}
                         </div>
-                        <select
+                        {/* <select
                           className="select select-bordered select-sm"
                           value={lead.twelfthEnglishMarks || ''}
                           onChange={e => handleLeadFieldChange(lead.id, 'twelfthEnglishMarks', e.target.value)}
@@ -381,7 +389,15 @@ const SalesDashboard = () => {
                           <option value="70-80">70-80%</option>
                           <option value="80-90">80-90%</option>
                           <option value=">90">&gt;90%</option>
-                        </select>
+                        </select> */}
+                        <input 
+                        type="text"
+                        placeholder='Enter Rank'
+                        className='input input-bordered input-sm w-20'
+                        value={lead.twelfthEnglishMarks || ''} 
+                        onChange={e => handleLeadFieldChange(lead.id, 'twelfthEnglishMarks', e.target.value)}
+                        onBlur={() => saveLeadDetails(lead)}
+                        />
                         <select
                           className="select select-bordered select-sm"
                           value={lead.twelfthYear || ''}
@@ -416,7 +432,7 @@ const SalesDashboard = () => {
                     </td>
                     <td className="px-6 py-4">
                       <div className="flex items-center gap-4">
-                        <div>
+                        {/* <div>
                           <input
                             type="checkbox"
                             className="checkbox checkbox-primary"
@@ -425,7 +441,7 @@ const SalesDashboard = () => {
                             onBlur={() => saveLeadDetails({ ...lead, salesStatus: undefined })}
                           />
                           <span className="ml-2 text-sm">Books</span>
-                        </div>
+                        </div> */}
                         <div>
                           <input
                             type="checkbox"

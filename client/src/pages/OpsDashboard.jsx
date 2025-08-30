@@ -181,9 +181,9 @@ const OpsDashboard = () => {
                   <th className="px-6 py-3">Name</th>
                   <th className="px-6 py-3">Number</th>
                   <th className="px-6 py-3">Batch</th>
-                  <th className="px-6 py-3">Books</th>
+                  {/* <th className="px-6 py-3">Books</th> */}
                   <th className="px-6 py-3">Added to Group</th>
-                  <th className="px-6 py-3">Registered on App</th>
+                  {/* <th className="px-6 py-3">Registered on App</th> */}
                   <th className="px-6 py-3">Amount Paid</th>
                   <th className="px-6 py-3">Proofs</th>
                 </tr>
@@ -197,7 +197,7 @@ const OpsDashboard = () => {
                     <td className="px-6 py-4 font-bold">{lead.name}</td>
                     <td className="px-6 py-4">{lead.phone}</td>
                     <td className="px-6 py-4">{lead.batch?.name || '-'}</td>
-                    <td className="px-6 py-4">{lead.books ? 'Yes' : 'No'}</td>
+                    {/* <td className="px-6 py-4">{lead.books ? 'Yes' : 'No'}</td> */}
                     <td className="px-6 py-4">
                       <button
                         className={`badge px-4 py-2 rounded-lg text-sm font-semibold ${lead.addedToGroup ? 'bg-success-50 text-success-700' : 'bg-gray-100 text-gray-500'} flex items-center`}
@@ -208,7 +208,7 @@ const OpsDashboard = () => {
                         {lead.addedToGroup ? 'Added' : 'Pending'}
                       </button>
                     </td>
-                    <td className="px-6 py-4">
+                    {/* <td className="px-6 py-4">
                       <button
                         className={`badge px-4 py-2 rounded-lg text-sm font-semibold ${lead.registeredOnApp ? 'bg-success-50 text-success-700' : 'bg-gray-100 text-gray-500'} flex items-center`}
                         onClick={() => handleToggle(lead.id, 'registeredOnApp', !lead.registeredOnApp)}
@@ -217,7 +217,7 @@ const OpsDashboard = () => {
                         <CheckCircle className="h-4 w-4 mr-1" />
                         {lead.registeredOnApp ? 'Registered' : 'Pending'}
                       </button>
-                    </td>
+                    </td> */}
                     <td className="px-6 py-4 font-bold text-success-700">
                       {/* Amount Paid Calculation */}
                       {(() => {

@@ -115,7 +115,7 @@ const LandingPage = () => {
           <div className="mx-auto max-w-md bg-black bg-opacity-40 rounded-xl p-8 shadow-2xl">
             <div className="flex items-center mb-8">
               <Building2 className="h-12 w-12 text-primary-300 drop-shadow-lg" />
-              <h1 className="ml-3 text-3xl font-bold text-white drop-shadow-lg">BM CRM Pro</h1>
+              <h1 className="ml-3 text-3xl font-bold text-white drop-shadow-lg">EC CRM Pro</h1>
             </div>
             
             <h2 className="text-2xl font-semibold text-white mb-4 drop-shadow-lg">
